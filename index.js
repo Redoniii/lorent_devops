@@ -10,6 +10,9 @@ app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
+// Sherben skedaret statike (p.sh. logo-n) nga folderi public
+app.use(express.static(path.join(__dirname, "public")));
+
 // Health: tregon statusin e aplikacionit
 app.get("/health", (req, res) => {
   res.status(200).json({
