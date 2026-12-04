@@ -33,9 +33,12 @@ index.js          # serveri Express me routes / dhe /health
 public/index.html # faqja home
 api/index.js      # pika hyrese per Vercel
 vercel.json       # konfigurimi per Vercel
+netlify.toml      # konfigurimi per Netlify
+netlify/functions/health.mjs  # /health si Netlify Function
 ```
 
 ## Deploy
 
 - **IaaS (VM lokale):** instalo Node.js ne VM, klono repo-n, `npm install`, `npm start`.
-- **PaaS (Vercel):** importo repo-n ne Vercel; `vercel.json` e konfiguron automatikisht.
+- **PaaS (Netlify):** ne netlify.com: "Add new project" → "Import an existing project" → GitHub → zgjidh kete repo → "Deploy". `netlify.toml` i jep te gjitha cilesimet (publish: `public`, functions: `netlify/functions`). Home sherbehet si faqe statike, `/health` si Netlify Function.
+- **PaaS (Vercel, alternative):** importo repo-n ne Vercel; `vercel.json` e konfiguron automatikisht.

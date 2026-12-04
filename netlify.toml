@@ -1,0 +1,4 @@
+# Konfigurimi per Netlify (PaaS)
+[build]
+  publish = "public"
+  functions = "netlify/functions"
