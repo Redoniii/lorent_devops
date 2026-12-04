@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>UIBM – Cloud</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#555}a:hover{color:#222}
+.card{transform:rotate(var(--r));box-shadow:0 18px 40px rgba(30,30,40,.12),0 2px 6px rgba(30,30,40,.06);transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease;cursor:default}
+.card:hover{transform:rotate(0deg) translateY(-8px) scale(1.03);box-shadow:0 30px 60px rgba(30,30,40,.18),0 6px 14px rgba(30,30,40,.08);z-index:2}
+.card>div:last-child{transition:filter .4s ease}
+.card:hover>div:last-child{filter:saturate(1.15)}
+.pin{transform:translateX(-50%);transition:transform .4s cubic-bezier(.3,1.6,.5,1),box-shadow .4s ease}
+.card:hover .pin{transform:translateX(-50%) translateY(-5px) scale(1.08)}
+.num{transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.card:hover .num{transform:rotate(-8deg) scale(1.15)}
+.logo{transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.logo:hover{transform:rotate(-10deg) scale(1.08)}
+.status{transition:transform .3s ease,box-shadow .3s ease}
+.status:hover{transform:translateX(-50%) translateY(-3px)!important;box-shadow:0 14px 28px rgba(30,30,40,.16)!important}
+@media (prefers-reduced-motion:reduce){.card,.pin,.num,.logo{transition:none}}
+</style>
+</head>
+<body style="background:#e6e6ea;display:flex;justify-content:center">
+<div style="position: relative; width: 720px; height: 1440px; overflow: hidden; box-sizing: border-box; font-family: Inter, system-ui, sans-serif; color: #1c1c1f; background-color: #f1f1f3; background-image: repeating-linear-gradient(0deg, rgba(0,0,0,0.045) 0px, rgba(0,0,0,0.045) 1px, transparent 1px, transparent 34px)">
+
+<header style="position: absolute; left: 0; right: 0; top: 64px; display: flex; flex-direction: column; align-items: center; gap: 18px">
+<div style="display: flex; align-items: center; gap: 12px">
+<div class="logo" style="width: 44px; height: 44px; border-radius: 12px; background: #F26B3A; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 16px rgba(242,107,58,0.35)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5z"></path></svg>
+</div>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.02em; color: #2b2b30">Cloud &amp; DevOps</span>
+</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 128px; line-height: 1; letter-spacing: -0.03em; color: #3a3a40">UIBM</h1>
+</header>
+
+<svg width="720" height="1440" viewBox="0 0 720 1440" fill="none" aria-hidden="true" style="position: absolute; left: 0; top: 0; pointer-events: none">
+<g stroke="#a9a9b2" stroke-width="2" stroke-dasharray="6 7" stroke-linecap="round">
+<path d="M330 420 C 380 430, 400 470, 430 490"></path>
+<path d="M440 610 C 400 650, 330 660, 290 700"></path>
+<path d="M330 830 C 380 840, 400 880, 430 910"></path>
+<path d="M440 1030 C 400 1070, 330 1080, 290 1120"></path>
+</g>
+</svg>
+
+<article class="card" style="position: absolute; left: 70px; top: 300px; width: 290px; --r: -3deg; background: #ffffff; border-radius: 24px; padding: 12px">
+<div class="pin" style="position: absolute; left: 50%; top: -22px; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffb08f, #f26b3a 60%, #c8461b); box-shadow: 0 8px 12px rgba(200,70,27,0.35)"></div>
+<div style="background: #ffefe6; border-radius: 16px; padding: 22px 20px 26px; display: flex; flex-direction: column; gap: 6px">
+<span class="num" style="display: inline-block; align-self: flex-start; font-family: Caveat, cursive; font-weight: 600; font-size: 34px; line-height: 1; color: #e2582a">01</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 25px; line-height: 1.2">Teknologjit e rrjetit per cloud</h2>
+</div>
+</article>
+
+<article class="card" style="position: absolute; left: 370px; top: 500px; width: 290px; --r: 3deg; background: #ffffff; border-radius: 24px; padding: 12px">
+<div class="pin" style="position: absolute; left: 50%; top: -22px; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #a9b8ff, #4d6bfe 60%, #2c44c4); box-shadow: 0 8px 12px rgba(44,68,196,0.35)"></div>
+<div style="background: #e8edff; border-radius: 16px; padding: 22px 20px 26px; display: flex; flex-direction: column; gap: 6px">
+<span class="num" style="display: inline-block; align-self: flex-start; font-family: Caveat, cursive; font-weight: 600; font-size: 34px; line-height: 1; color: #3552e0">02</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 25px; line-height: 1.2">Sistemet e shperndara</h2>
+</div>
+</article>
+
+<article class="card" style="position: absolute; left: 70px; top: 710px; width: 290px; --r: -2deg; background: #ffffff; border-radius: 24px; padding: 12px">
+<div class="pin" style="position: absolute; left: 50%; top: -22px; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #cdb4ff, #8b5cf6 60%, #6232c9); box-shadow: 0 8px 12px rgba(98,50,201,0.35)"></div>
+<div style="background: #f1e8ff; border-radius: 16px; padding: 22px 20px 26px; display: flex; flex-direction: column; gap: 6px">
+<span class="num" style="display: inline-block; align-self: flex-start; font-family: Caveat, cursive; font-weight: 600; font-size: 34px; line-height: 1; color: #7442e0">03</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 25px; line-height: 1.2">DEVOPS, Infrastruktura cloud dhe virtualizimi</h2>
+</div>
+</article>
+
+<article class="card" style="position: absolute; left: 370px; top: 920px; width: 290px; --r: 3deg; background: #ffffff; border-radius: 24px; padding: 12px">
+<div class="pin" style="position: absolute; left: 50%; top: -22px; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffb08f, #f26b3a 60%, #c8461b); box-shadow: 0 8px 12px rgba(200,70,27,0.35)"></div>
+<div style="background: #ffefe6; border-radius: 16px; padding: 22px 20px 26px; display: flex; flex-direction: column; gap: 6px">
+<span class="num" style="display: inline-block; align-self: flex-start; font-family: Caveat, cursive; font-weight: 600; font-size: 34px; line-height: 1; color: #e2582a">04</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 25px; line-height: 1.2">Inxhinieri softuerike per siteme ne shkalle cloud</h2>
+</div>
+</article>
+
+<article class="card" style="position: absolute; left: 70px; top: 1130px; width: 290px; --r: -3deg; background: #ffffff; border-radius: 24px; padding: 12px">
+<div class="pin" style="position: absolute; left: 50%; top: -22px; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #a9b8ff, #4d6bfe 60%, #2c44c4); box-shadow: 0 8px 12px rgba(44,68,196,0.35)"></div>
+<div style="background: #e8edff; border-radius: 16px; padding: 22px 20px 26px; display: flex; flex-direction: column; gap: 6px">
+<span class="num" style="display: inline-block; align-self: flex-start; font-family: Caveat, cursive; font-weight: 600; font-size: 34px; line-height: 1; color: #3552e0">05</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 25px; line-height: 1.2">Menaxhimi i te dhenave ne cloud</h2>
+</div>
+</article>
+
+<a href="/health" class="status" style="position: absolute; left: 50%; top: 1368px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 999px; background: #ffffff; color: #2b2b30; text-decoration: none; font-weight: 600; font-size: 15px; box-shadow: 0 8px 20px rgba(30,30,40,.10)">
+<span id="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #a9a9b2"></span>
+<span id="status-text">Statusi i aplikacionit: duke kontrolluar…</span>
+</a>
+
+</div>
+<script>
+fetch("/health").then(function (r) { return r.json(); }).then(function (d) {
+  var ok = d.status === "ok";
+  document.getElementById("dot").style.background = ok ? "#16a34a" : "#dc2626";
+  document.getElementById("status-text").textContent = ok ? "Statusi i aplikacionit: OK" : "Statusi i aplikacionit: problem";
+}).catch(function () {
+  document.getElementById("dot").style.background = "#dc2626";
+  document.getElementById("status-text").textContent = "Statusi i aplikacionit: nuk u arrit";
+});
+</script>
+</body>
+</html>
