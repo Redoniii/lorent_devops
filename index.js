@@ -26,7 +26,7 @@ app.use((req, res) => {
 });
 
 // Kur ekzekutohet direkt (lokalisht ose ne VM) nis serverin.
-// Ne Vercel, app eksportohet dhe Vercel e ekzekuton vete.
+// Perndryshe app vetem eksportohet.
 if (require.main === module) {
   app.listen(PORT, "0.0.0.0", () => {
     console.log(`Serveri po punon ne http://localhost:${PORT}`);

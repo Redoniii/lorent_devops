@@ -31,8 +31,6 @@ Porti mund te ndryshohet me variablen `PORT` (p.sh. `PORT=8080 npm start`).
 ```
 index.js          # serveri Express me routes / dhe /health
 public/index.html # faqja home
-api/index.js      # pika hyrese per Vercel
-vercel.json       # konfigurimi per Vercel
 netlify.toml      # konfigurimi per Netlify
 netlify/functions/health.mjs  # /health si Netlify Function
 ```
@@ -41,4 +39,3 @@ netlify/functions/health.mjs  # /health si Netlify Function
 
 - **IaaS (VM lokale):** instalo Node.js ne VM, klono repo-n, `npm install`, `npm start`.
 - **PaaS (Netlify):** ne netlify.com: "Add new project" → "Import an existing project" → GitHub → zgjidh kete repo → "Deploy". `netlify.toml` i jep te gjitha cilesimet (publish: `public`, functions: `netlify/functions`). Home sherbehet si faqe statike, `/health` si Netlify Function.
-- **PaaS (Vercel, alternative):** importo repo-n ne Vercel; `vercel.json` e konfiguron automatikisht.
